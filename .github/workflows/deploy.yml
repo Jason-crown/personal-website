@@ -1,0 +1,34 @@
+name: Deploy to S3 and CloudFront
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  id-token: write # lets the job get a GitHub OIDC token for AWS
+  contents: read
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Log in to AWS with OIDC (no stored keys)
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::345736954656:role/github-actions-personal-website-deploy
+          aws-region: ca-central-1
+
+      - name: Upload the site to S3
+        run: >
+          aws s3 sync . s3://jasonklutse-personal-website --delete
+          --exclude ".git/*" --exclude ".github/*" --exclude "README.md"
+
+      - name: Refresh CloudFront so the new version shows up
+        run: aws cloudfront create-invalidation --distribution-id EL3PDA46VG3SH --paths "/*"

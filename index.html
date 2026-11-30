@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jason Klutse, software engineering co-op student</title>
+  <meta name="description" content="Jason Klutse is a Software Engineering co-op student at the University of Guelph who builds back ends, security tools and programs that run in a terminal.">
+  <meta property="og:title" content="Jason Klutse">
+  <meta property="og:description" content="Software Engineering co-op student at the University of Guelph.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112..125,500..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-head">
+    <a class="wordmark" href="#top">Jason Klutse</a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#elsewhere">Beyond class</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="intro-name">
+      <div class="board-wrap">
+        <div class="board" id="board" aria-hidden="true"></div>
+        <p class="board-hint">This is a Minesweeper board, and the mines spell my name. Click any tile to cover it up and watch it solve again.</p>
+      </div>
+
+      <div class="intro">
+        <h1 id="intro-name" class="visually-hidden">Jason Klutse</h1>
+        <p class="lede">I'm a Software Engineering co-op student at the University of Guelph. I like back ends, security tools and programs that run in a terminal, all the way down to C and 68k Assembly.</p>
+        <p class="status">Looking for a Winter or Summer 2027 co-op.</p>
+        <ul class="actions">
+          <li><a class="button" href="mailto:jklutse@uoguelph.ca">Email me</a></li>
+          <li><a href="https://github.com/Jason-crown">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/jason-klutse/">LinkedIn</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-title">
+      <h2 id="work-title">Selected work</h2>
+
+      <article class="project project--lead">
+        <h3>ThreatLens</h3>
+        <p class="what">Scans uploaded security logs for brute-force attacks, password spraying and suspicious logins, ranks what it finds by severity, then has Gemini explain the worst threats in plain language.</p>
+        <p class="role">I built the Flask back end and detection rules with Carl Asojo, while Robert Rodriguez built the front end. It started at GDG HackDay during Hacktoberfest 2026 and we're still working on it.</p>
+        <p class="stack">Python, Flask, Tailwind CSS, Gemini API</p>
+        <p class="links"><a href="https://github.com/robertrodrigu3z/ThreatLens">Code on GitHub</a></p>
+      </article>
+
+      <article class="project">
+        <h3>Meridian</h3>
+        <p class="what">An agricultural forecasting platform with 40 contributors and five languages, maintained by my course team through tickets, pull requests and code review.</p>
+        <p class="role">I wrote a regression test for a Java REST endpoint and proved it catches the bug with a mutation experiment, then updated the team's API contract for the behaviour a fix had changed.</p>
+        <p class="stack">Java, Python, Docker, GitHub</p>
+        <p class="links"><a href="https://github.com/johnakinyemi-teaching/meridian-release/pull/48">Read the pull request</a></p>
+      </article>
+
+      <article class="project">
+        <h3>Terminal-Snake</h3>
+        <p class="what">Snake for the terminal, written in C on a linked-list engine instead of a fixed grid, with a settings menu for skins, colours, speed, board size and win conditions.</p>
+        <p class="stack">C, Make</p>
+        <p class="links"><a href="https://github.com/Jason-crown/Terminal-Snake">Code on GitHub</a></p>
+      </article>
+
+      <article class="project">
+        <h3>Data structures</h3>
+        <p class="what">Linked lists, stacks, queues, hash tables and binary search trees written from scratch in C, Java, Python and JavaScript. The C versions manage their own memory.</p>
+        <p class="stack">C, Java, Python, JavaScript</p>
+        <p class="links"><a href="https://github.com/Jason-crown/data-structures">Code on GitHub</a></p>
+      </article>
+
+      <article class="project">
+        <h3>Dynamic Board Library</h3>
+        <p class="what">A small C library for character boards whose size is chosen at runtime, meant as the base for grid games. The board at the top of this page works on the same idea.</p>
+        <p class="stack">C, Make</p>
+        <p class="links"><a href="https://github.com/Jason-crown/Dynamic-Board-Library">Code on GitHub</a></p>
+      </article>
+
+      <p class="more">Everything else, including PDF and text tools in Python and games in 68k Assembly, is on <a href="https://github.com/Jason-crown">my GitHub</a>.</p>
+    </section>
+
+    <section class="elsewhere" id="elsewhere" aria-labelledby="elsewhere-title">
+      <h2 id="elsewhere-title">Beyond class</h2>
+      <dl class="facts">
+        <div>
+          <dt>GryphCTF</dt>
+          <dd>Competed twice, in March and November 2026, on a four-person team solving web exploitation, cryptography, reverse engineering and forensics challenges.</dd>
+        </div>
+        <div>
+          <dt>SOCIS Coding Competition</dt>
+          <dd>LeetCode and ICPC-style problems against the clock, October 2026.</dd>
+        </div>
+        <div>
+          <dt>GDG HackDay</dt>
+          <dd>Where ThreatLens started, during Hacktoberfest 2026.</dd>
+        </div>
+        <div>
+          <dt>AWS Student Builder Group</dt>
+          <dd>Member at the University of Guelph. This site's deployment pipeline grew out of one of the group's workshops.</dd>
+        </div>
+      </dl>
+
+      <h2 class="sub">Education</h2>
+      <p class="edu"><strong>University of Guelph</strong>, Bachelor of Computing (Honours), Software Engineering, Co-op. Started in 2025, expected to graduate in April 2029.</p>
+      <p class="edu">I speak English and French (DELF B2).</p>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Get in touch</h2>
+      <p>The fastest way to reach me is email. I'm happy to talk about co-op roles, projects or anything on this page.</p>
+      <p class="contact-email"><a href="mailto:jklutse@uoguelph.ca">jklutse@uoguelph.ca</a></p>
+      <ul class="actions">
+        <li><a href="https://github.com/Jason-crown">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/jason-klutse/">LinkedIn</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <p>Written by hand in HTML, CSS and JavaScript. Every push to GitHub deploys it to Amazon S3 and CloudFront through GitHub Actions.</p>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

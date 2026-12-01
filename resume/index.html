@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jason Klutse – Resume</title>
+<style>
+  @page { size: Letter; margin: 0.5in 0.55in; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Carlito", "Calibri", sans-serif; font-size: 11pt; line-height: 1.28; color: #111; }
+  @media screen { body { max-width: 8.5in; margin: 0 auto; padding: 0.5in 0.55in; } }
+  a { color: inherit; text-decoration: none; }
+  header { text-align: center; margin-bottom: 5pt; }
+  h1 { font-size: 20pt; font-weight: 700; letter-spacing: 0.5pt; line-height: 1.05; }
+  .contact { font-size: 9.5pt; margin-top: 2pt; }
+  .contact span { white-space: nowrap; }
+  .contact span + span::before { content: "|"; margin: 0 4pt; color: #777; }
+  h2 { font-size: 11.5pt; font-weight: 700; color: #1a3d6d; border-bottom: 0.8pt solid #1a3d6d; padding-bottom: 1pt; margin: 9pt 0 3.5pt; letter-spacing: 0.3pt; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 10pt; }
+  .row .right { white-space: nowrap; flex-shrink: 0; }
+  .entry { margin-top: 5pt; }
+  .entry:first-of-type { margin-top: 0; }
+  .sub { font-style: italic; }
+  ul { margin: 1pt 0 0 13pt; }
+  li { margin-top: 0.6pt; padding-left: 1pt; }
+  .skills p { margin-top: 0.6pt; }
+  .more { margin-top: 5pt; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Jason Klutse</h1>
+  <div class="contact">
+    <span>Guelph, ON</span><span>365-880-6099</span><span>jklutse@uoguelph.ca</span><span>linkedin.com/in/jason-klutse</span><span>github.com/Jason-crown</span><span>d35w6e6grh1g5p.cloudfront.net</span>
+  </div>
+</header>
+
+<h2>Education</h2>
+<div class="entry">
+  <div class="row"><div><b>University of Guelph</b> — Bachelor of Computing (Honours), Software Engineering (Co-op)</div><div class="right">2025 – Apr 2029 (expected)</div></div>
+  <div>GPA: 82% &nbsp;·&nbsp; Languages: English (fluent), French (DELF B2)</div>
+</div>
+
+<h2>Technical Skills</h2>
+<div class="skills">
+  <p><b>Languages:</b> Python, C, C++, Java, JavaScript, HTML/CSS, Motorola 68000 Assembly &nbsp;·&nbsp; <b>Systems:</b> Linux/CLI, macOS, Windows</p>
+  <p><b>Tools:</b> Flask, Tailwind CSS, Gemini API, Git, GitHub, GitLab, Docker, AWS (S3, CloudFront, IAM), GitHub Actions, VS Code, JetBrains, Claude Code</p>
+  <p><b>Practices:</b> Unit and regression testing, mutation testing, pull-request code review, pair programming, Agile</p>
+</div>
+
+<h2>Projects</h2>
+<div class="entry">
+  <div class="row"><div><b>ThreatLens — Security Log Analysis Dashboard</b> <span class="sub">| Python, Flask, Gemini API, Tailwind CSS</span></div><div class="right">Oct 2026 – Present</div></div>
+  <div class="sub">Built at GDG HackDay (Hacktoberfest) · github.com/robertrodrigu3z/ThreatLens</div>
+  <ul>
+    <li>Co-developed the Flask back end of a SOC-style dashboard (3-person team) that analyzes uploaded CSV security logs and flags suspicious logins; still in active development.</li>
+    <li>Built a rule-based detection engine with five detectors (repeated failed logins, password spraying, distributed attacks, successful login after failures, off-hours logins) using tunable thresholds and High/Medium/Low severity ranking.</li>
+    <li>Integrated the Gemini API to explain top threats in plain language; normalized mixed-timezone log timestamps.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><div><b>Meridian — Legacy Platform Maintenance</b> <span class="sub">| Java, Python, Docker, GitHub</span></div><div class="right">2026</div></div>
+  <div class="sub">Team course project, University of Guelph</div>
+  <ul>
+    <li>Contributed to a 40-contributor agricultural forecasting codebase (Java, Python, C, Fortran, TypeScript), working from team tickets through pull requests and peer review (2 PRs merged).</li>
+    <li>Wrote a regression test for a Java REST endpoint and proved it catches the targeted bug with a mutation experiment (suite went from 247 passing to 1 failing under the mutation; 248 passing on merge).</li>
+    <li>Updated interface-contract docs for 5 API behaviours changed by a fix, verified against the source, a running API and the test suite in Docker.</li>
+    <li>Used Claude Code agents to draft tests and docs, then ran, reviewed and verified every change before submitting.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><div><b>Personal Website and CI/CD Pipeline</b> <span class="sub">| HTML, CSS, JavaScript, AWS S3, CloudFront, IAM, GitHub Actions</span></div><div class="right">Nov 2026</div></div>
+  <ul>
+    <li>Deployed a hand-written website to Amazon S3 behind CloudFront over HTTPS, keeping the bucket private.</li>
+    <li>Built a GitHub Actions pipeline that redeploys the site on every push, authenticating to AWS with OIDC instead of stored keys through a least-privilege IAM role scoped to one repository, bucket and distribution.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><div><b>Dynamic DNA Database</b> <span class="sub">| C</span></div><div class="right">Nov – Dec 2025</div></div>
+  <ul>
+    <li>Loaded DNA-record CSV files into a dynamically resized array of structs, using malloc, realloc and free.</li>
+    <li>Implemented analytical queries and add/delete operations with pointer and bounds checking; tested on ~10,000-record datasets with memory verified.</li>
+  </ul>
+</div>
+<p class="more"><b>More projects</b> (github.com/Jason-crown): Procedural Platformer (JavaScript; seeded levels, 5 enemy types) · Minesweeper (JavaScript; safe first click, chording, unit-tested game logic) · PDF Merger (Python) · Connect-N in 68000 Assembly</p>
+
+<h2>Experience</h2>
+<div class="entry">
+  <div class="row"><div><b>Technical Aid Coordinator</b> — OFSAA Girls Volleyball Livestream, Canadian Games Park, Welland</div><div class="right">Aug 2022 – Mar 2023</div></div>
+  <ul>
+    <li>Led a 15-person technical team operating robotic cameras for a live sports broadcast, programming preset camera moves.</li>
+    <li>Built match-day stream overlays and set up and troubleshot camera and streaming equipment between matches.</li>
+  </ul>
+</div>
+
+<h2>Competitions</h2>
+<div class="entry">
+  <div class="row"><div><b>GryphCTF (2×)</b> — Guelph Cyber Security Society · 4-person team: web, crypto, reversing, forensics, Linux</div><div class="right">Mar &amp; Nov 2026</div></div>
+</div>
+<div class="entry">
+  <div class="row"><div><b>SOCIS Coding Competition</b> — University of Guelph · ICPC-style algorithm problems, timed 3-hour contest</div><div class="right">Oct 2026</div></div>
+</div>
+</body>
+</html>
